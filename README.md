@@ -3,6 +3,7 @@
 **Score sign-up forms for fake accounts and bots.** Give it what you know about a registration; get back a risk score from 0 to 100, a level (`low` / `medium` / `high`) and the signals that explain it. It never blocks anything itself: you decide whether to accept, ask for a captcha, ask for verification or refuse.
 
 [![CI](https://github.com/benzepeda/signup-shield/actions/workflows/ci.yml/badge.svg)](https://github.com/benzepeda/signup-shield/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/signup-shield.svg)](https://www.npmjs.com/package/signup-shield)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
 ![Node 18+ · Deno · Bun · browsers](https://img.shields.io/badge/runs%20on-Node%2018%2B%20%C2%B7%20Deno%20%C2%B7%20Bun%20%C2%B7%20browsers-informational.svg)
@@ -16,10 +17,10 @@ Every open sign-up form attracts throw-away accounts, scripted registrations and
 ## Install
 
 ```sh
-npm install github:benzepeda/signup-shield
+npm install signup-shield
 ```
 
-It is installed straight from GitHub (it is not published on npm); the package builds itself on install. TypeScript types, ESM and CommonJS are included. **Zero runtime dependencies.**
+TypeScript types, ESM and CommonJS are included. **Zero runtime dependencies.**
 
 ## Usage
 
@@ -205,7 +206,7 @@ signup-shield --email "$EMAIL" --name "$NAME" --json > risk.json || echo "not lo
 
 Node 18+, Bun and Deno. In browsers everything works except the MX lookup, which is skipped and reported as such (see the [demo](https://benzepeda.github.io/signup-shield/)).
 
-With Deno or Bun, install it the same way (`npm install github:benzepeda/signup-shield` in a project with a `package.json`) and `import { assess } from "signup-shield"`. CI imports the build in both runtimes on every push.
+With Deno or Bun, install it the same way (`npm install signup-shield` in a project with a `package.json`) and `import { assess } from "signup-shield"`. CI imports the build in both runtimes on every push.
 
 ## Privacy
 

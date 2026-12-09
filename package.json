@@ -9,21 +9,19 @@
     "type": "git",
     "url": "git+https://github.com/benzepeda/signup-shield.git"
   },
-  "homepage": "https://github.com/benzepeda/signup-shield#readme",
+  "homepage": "https://benzepeda.github.io/signup-shield/",
   "bugs": {
     "url": "https://github.com/benzepeda/signup-shield/issues"
   },
   "keywords": [
-    "signup",
-    "registration",
-    "fraud",
-    "bot",
-    "spam",
-    "fake-accounts",
+    "bot-detection",
     "disposable-email",
-    "risk-score",
-    "anti-abuse",
-    "security"
+    "fraud-detection",
+    "risk-scoring",
+    "signup",
+    "spam-prevention",
+    "typescript",
+    "zero-dependencies"
   ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -74,5 +72,9 @@
     "typescript-eslint": "^8.18.0",
     "vite": "^6.3.5",
     "vitest": "^3.2.4"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
   }
 }

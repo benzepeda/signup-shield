@@ -1,5 +1,7 @@
 # signup-shield
 
+[![npm](https://img.shields.io/npm/v/signup-shield.svg)](https://www.npmjs.com/package/signup-shield)
+
 **Detecta registros falsos o de bots en formularios de alta.** Le pasás los datos del registro y te devuelve un puntaje de riesgo de 0 a 100, un nivel (`low` / `medium` / `high`) y la lista de señales que lo explican. No bloquea nada por su cuenta: vos decidís si aceptás, pedís captcha, pedís verificación o bloqueás.
 
 **[Demo en vivo](https://benzepeda.github.io/signup-shield/)** · [English README](README.md) (documentación completa)
@@ -7,10 +9,10 @@
 ## Instalación
 
 ```sh
-npm install github:benzepeda/signup-shield
+npm install signup-shield
 ```
 
-Se instala directo desde GitHub (no está en npm) y se compila solo. Trae tipos de TypeScript, ESM y CommonJS. **Sin dependencias.** Funciona en Node 18+, Deno, Bun y en el navegador (salvo la consulta de MX).
+Trae tipos de TypeScript, ESM y CommonJS. **Sin dependencias.** Funciona en Node 18+, Deno, Bun y en el navegador (salvo la consulta de MX).
 
 ## Uso
 
