@@ -26,6 +26,8 @@ export default tseslint.config(
         Deno: "readonly",
         Bun: "readonly",
         setTimeout: "readonly",
+        setInterval: "readonly",
+        Option: "readonly",
       },
     },
   },
