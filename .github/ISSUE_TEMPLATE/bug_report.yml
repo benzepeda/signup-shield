@@ -1,0 +1,38 @@
+name: Bug report
+description: Something does not work, or a sign-up is scored clearly wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report! Please **do not paste real personal data**: replace emails with `@example.com` addresses and IPs with documentation ranges (192.0.2.x, 198.51.100.x, 203.0.113.x).
+        Security problems go to the Security tab → Report a vulnerability, not here.
+  - type: textarea
+    id: input
+    attributes:
+      label: Input
+      description: The `assess` input (anonymised) and options, or the CLI command.
+      render: ts
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What you got
+      description: The result (score, level, signals) or the error.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and runtime
+      placeholder: "signup-shield 0.1.0, Node 22 / Deno 2 / Bun 1 / browser"
+    validations:
+      required: true

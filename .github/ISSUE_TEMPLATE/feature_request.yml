@@ -1,0 +1,22 @@
+name: Feature request
+description: A new signal, country, option or idea
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What abuse pattern or need is this about?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How it could work, and how it might cause false positives for real people.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Data sources
+      description: For new lists (domains, ASNs, numbering plans), the public source and its licence.
