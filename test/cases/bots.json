@@ -1,0 +1,220 @@
+[
+  {
+    "name": "Script: disposable, random, curl, instant",
+    "expect": "high",
+    "emailParts": ["xk29381745", "mailinator.com"],
+    "input": { "name": "asdf", "userAgent": "curl/8.4.0", "ip": "198.51.100.77", "fillMs": 700 },
+    "signals": ["too-fast", "email-disposable", "email-random", "name-junk", "user-agent"]
+  },
+  {
+    "name": "Honeypot filled, rest looks human",
+    "expect": "high",
+    "input": {
+      "email": "carlos.mendez@example.com",
+      "name": "Carlos Méndez",
+      "phone": "+503 7012 3456",
+      "country": "SV",
+      "ipCountry": "SV",
+      "userAgent": "chrome",
+      "fillMs": 20000,
+      "honeypot": "https://cheap-links.example.net"
+    },
+    "signals": ["honeypot"]
+  },
+  {
+    "name": "Form posted in 300 ms",
+    "expect": "high",
+    "input": {
+      "email": "laura.gomez@example.org",
+      "name": "Laura Gómez",
+      "userAgent": "chrome",
+      "fillMs": 300
+    },
+    "signals": ["too-fast"]
+  },
+  {
+    "name": "Disposable plus test name",
+    "expect": "high",
+    "emailParts": ["laura", "yopmail.com"],
+    "input": { "name": "test test", "userAgent": "chrome", "fillMs": 12000 }
+  },
+  {
+    "name": "Disposable from a data centre",
+    "expect": "high",
+    "emailParts": ["pedro.ruiz", "guerrillamail.com"],
+    "input": { "name": "Pedro Ruiz", "asn": 14061, "userAgent": "chrome", "fillMs": 15000 }
+  },
+  {
+    "name": "Random address, cloud IP, python",
+    "expect": "high",
+    "input": {
+      "email": "user83920174@example.net",
+      "name": "Michael Brown",
+      "asn": "AS16509",
+      "userAgent": "python-requests/2.31.0",
+      "fillMs": 9000
+    }
+  },
+  {
+    "name": "Keyboard mash everywhere",
+    "expect": "high",
+    "input": {
+      "email": "qwhzxkvrtpl@example.com",
+      "name": "qwerty",
+      "company": "company",
+      "phone": "12345",
+      "country": "US",
+      "userAgent": "chrome",
+      "fillMs": 8000
+    }
+  },
+  {
+    "name": "Fast, repeated IP, wrong country",
+    "expect": "high",
+    "input": {
+      "email": "anna.smith@example.org",
+      "name": "Anna Smith",
+      "country": "GB",
+      "ipCountry": "RU",
+      "recentSignupsFromIp": 12,
+      "ip": "203.0.113.200",
+      "userAgent": "chrome",
+      "fillMs": 2000
+    }
+  },
+  {
+    "name": "Headless browser on a VPN, quick",
+    "expect": "high",
+    "input": {
+      "email": "jlee@example.com",
+      "name": "James Lee",
+      "ipOrg": "Example VPN Services Ltd",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/120.0.6099.71 Safari/537.36",
+      "fillMs": 2500
+    }
+  },
+  {
+    "name": "Disposable, name is the local part with digits",
+    "expect": "high",
+    "emailParts": ["kx88219", "sharklasers.com"],
+    "input": { "name": "kx88219", "userAgent": "chrome", "fillMs": 11000 }
+  },
+  {
+    "name": "Domain on the site's own deny list",
+    "expect": "high",
+    "input": {
+      "email": "someone@example.net",
+      "name": "Someone Real",
+      "userAgent": "chrome",
+      "fillMs": 20000
+    },
+    "options": { "denyDomains": ["example.net"] },
+    "signals": ["email-denylist"]
+  },
+  {
+    "name": "Spam name with a URL",
+    "expect": "high",
+    "input": {
+      "email": "buy99999pills@example.com",
+      "name": "Cheap pills www.example.com",
+      "company": "asdf",
+      "userAgent": "",
+      "fillMs": 9000
+    }
+  },
+  {
+    "name": "Repeated letters and disposable",
+    "expect": "high",
+    "emailParts": ["aaa", "sharklasers.com"],
+    "input": { "name": "aaa", "company": "aaa", "userAgent": "chrome", "fillMs": 9000 }
+  },
+  {
+    "name": "Spanish placeholders, fast",
+    "expect": "high",
+    "input": {
+      "email": "prueba@example.com",
+      "name": "Prueba Prueba",
+      "company": "Mi empresa",
+      "phone": "0000000000",
+      "country": "MX",
+      "userAgent": "chrome",
+      "fillMs": 2500
+    }
+  },
+  {
+    "name": "Portuguese placeholders, disposable",
+    "expect": "high",
+    "emailParts": ["teste", "temp-mail.org"],
+    "input": { "name": "Teste", "company": "teste", "userAgent": "chrome", "fillMs": 10000 }
+  },
+  {
+    "name": "French placeholders, disposable",
+    "expect": "high",
+    "emailParts": ["essai", "trashmail.com"],
+    "input": { "name": "Essai", "company": "Entreprise", "userAgent": "firefox", "fillMs": 10000 }
+  },
+  {
+    "name": "Wget from AWS, burst of sign-ups",
+    "expect": "high",
+    "input": {
+      "email": "orders@example.org",
+      "name": "Order Desk",
+      "asn": 16509,
+      "recentSignupsFromIp": 5,
+      "userAgent": "Wget/1.21.4",
+      "fillMs": 6000
+    }
+  },
+  {
+    "name": "Form labels typed as values",
+    "expect": "high",
+    "input": {
+      "email": "firstname.lastname@example.com",
+      "name": "firstname lastname",
+      "phone": "+1 555 201 4477",
+      "country": "SV",
+      "recentSignupsFromIp": 4,
+      "userAgent": "chrome",
+      "fillMs": 9000
+    }
+  },
+  {
+    "name": "Honeypot with a single character",
+    "expect": "high",
+    "input": {
+      "email": "li.na@example.com",
+      "name": "Li Na",
+      "userAgent": "chrome",
+      "fillMs": 15000,
+      "honeypot": "1"
+    }
+  },
+  {
+    "name": "No vowels, keyboard name, fake browser",
+    "expect": "high",
+    "input": {
+      "email": "qwhzxkvrtpl@example.net",
+      "name": "zxcvb",
+      "userAgent": "Mozilla/5.0",
+      "fillMs": 8000
+    }
+  },
+  {
+    "name": "10-minute inbox from abroad",
+    "expect": "high",
+    "emailParts": ["sofia.mora", "10minutemail.com"],
+    "input": {
+      "name": "Sofía Mora",
+      "country": "CR",
+      "ipCountry": "VN",
+      "userAgent": "chrome",
+      "fillMs": 14000
+    }
+  },
+  {
+    "name": "Throw-away inbox via script, quick",
+    "expect": "high",
+    "emailParts": ["k1m9x2", "1secmail.com"],
+    "input": { "name": "Kim", "userAgent": "python-requests/2.31.0", "fillMs": 2900 }
+  }
+]

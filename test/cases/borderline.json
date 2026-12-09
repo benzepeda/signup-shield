@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Disposable inbox alone",
+    "expect": "medium",
+    "emailParts": ["valentina.cruz", "maildrop.cc"],
+    "input": { "name": "Valentina Cruz", "userAgent": "chrome", "fillMs": 20000 }
+  },
+  {
+    "name": "Quick but plausible",
+    "expect": "medium",
+    "input": {
+      "email": "tomas.herrera@example.com",
+      "name": "Tomás Herrera",
+      "userAgent": "chrome",
+      "fillMs": 2000
+    }
+  },
+  {
+    "name": "Cloud IP and a plus alias",
+    "expect": "medium",
+    "input": {
+      "email": "erik+trial@example.org",
+      "name": "Erik Lindqvist",
+      "asn": 24940,
+      "userAgent": "firefox",
+      "fillMs": 20000
+    }
+  },
+  {
+    "name": "Test name and provider typo",
+    "expect": "medium",
+    "emailParts": ["mario", "hotmial.com"],
+    "input": { "name": "Mario Test", "userAgent": "chrome", "fillMs": 20000 }
+  },
+  {
+    "name": "Wrong country and impossible phone",
+    "expect": "medium",
+    "input": {
+      "email": "amina.diallo@example.com",
+      "name": "Amina Diallo",
+      "phone": "+221 77 123 45",
+      "country": "SN",
+      "ipCountry": "FR",
+      "userAgent": "android",
+      "fillMs": 25000
+    }
+  },
+  {
+    "name": "Repeated IP and a script user agent",
+    "expect": "medium",
+    "input": {
+      "email": "hiro.tanaka@example.net",
+      "name": "Hiro Tanaka",
+      "recentSignupsFromIp": 6,
+      "userAgent": "Go-http-client/2.0",
+      "fillMs": 20000
+    }
+  },
+  {
+    "name": "Random handle typed as the name",
+    "expect": "medium",
+    "input": {
+      "email": "ka7x2q9m4z@example.com",
+      "name": "ka7x2q9m4z",
+      "userAgent": "chrome",
+      "fillMs": 15000
+    }
+  },
+  {
+    "name": "Junk company from a hosting network",
+    "expect": "medium",
+    "input": {
+      "email": "olga.petrova@example.org",
+      "name": "Olga Petrova",
+      "company": "N/A",
+      "ipOrg": "Hetzner Online GmbH",
+      "userAgent": "chrome",
+      "fillMs": 20000
+    }
+  },
+  {
+    "name": "Fast fill with a custom 5 s minimum",
+    "expect": "medium",
+    "input": {
+      "email": "lucas.martin@example.com",
+      "name": "Lucas Martin",
+      "userAgent": "chrome",
+      "fillMs": 4000
+    },
+    "options": { "minFillMs": 5000 }
+  },
+  {
+    "name": "Stricter thresholds turn 25 points into medium",
+    "expect": "medium",
+    "input": {
+      "email": "nadia.k@example.com",
+      "name": "Nadia K.",
+      "asn": 63949,
+      "userAgent": "chrome",
+      "fillMs": 20000
+    },
+    "options": { "thresholds": { "medium": 20, "high": 80 } }
+  }
+]

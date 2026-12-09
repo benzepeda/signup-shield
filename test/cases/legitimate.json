@@ -1,0 +1,549 @@
+[
+  {
+    "name": "El Salvador, compound surname with accents",
+    "expect": "low",
+    "input": {
+      "email": "maria.lopez@example.com",
+      "name": "María José López-Núñez",
+      "company": "Tortillería La Esperanza",
+      "phone": "+503 7012 3456",
+      "country": "SV",
+      "ipCountry": "SV",
+      "ip": "203.0.113.10",
+      "userAgent": "chrome",
+      "fillMs": 24000
+    }
+  },
+  {
+    "name": "Mexico, long compound name",
+    "expect": "low",
+    "input": {
+      "email": "jose.nunez@example.org",
+      "name": "José Ñúñez de la Peña y Ortíz",
+      "phone": "+52 55 1234 5678",
+      "country": "MX",
+      "ipCountry": "MX",
+      "userAgent": "android",
+      "fillMs": 41000
+    }
+  },
+  {
+    "name": "Spain, Basque name",
+    "expect": "low",
+    "input": {
+      "email": "inigo@example.net",
+      "name": "Íñigo Etxeberria Goñi",
+      "phone": "+34 612 34 56 78",
+      "country": "ES",
+      "ipCountry": "ES",
+      "userAgent": "firefox",
+      "fillMs": 19000
+    }
+  },
+  {
+    "name": "Brazil, small business",
+    "expect": "low",
+    "input": {
+      "email": "joao.goncalves@example.com",
+      "name": "João Gonçalves da Silva",
+      "company": "Padaria Sabor do Bairro Ltda",
+      "phone": "+55 11 91234-5678",
+      "country": "BR",
+      "ipCountry": "BR",
+      "userAgent": "android",
+      "fillMs": 35000
+    }
+  },
+  {
+    "name": "Portugal",
+    "expect": "low",
+    "input": {
+      "email": "ines.conceicao@example.com",
+      "name": "Inês Conceição",
+      "phone": "+351 912 345 678",
+      "country": "PT",
+      "ipCountry": "PT",
+      "userAgent": "safari-ios",
+      "fillMs": 16000
+    }
+  },
+  {
+    "name": "France, national phone format",
+    "expect": "low",
+    "input": {
+      "email": "fx.lefevre@example.org",
+      "name": "François-Xavier Lefèvre",
+      "company": "Boulangerie Lefèvre & Fils",
+      "phone": "06 12 34 56 78",
+      "country": "FR",
+      "ipCountry": "FR",
+      "userAgent": "chrome",
+      "fillMs": 22000
+    }
+  },
+  {
+    "name": "Germany, umlauts and eszett",
+    "expect": "low",
+    "input": {
+      "email": "j.mueller@example.net",
+      "name": "Jürgen Müller-Weiß",
+      "company": "Müller Maschinenbau GmbH",
+      "phone": "+49 151 23456789",
+      "country": "DE",
+      "ipCountry": "DE",
+      "userAgent": "firefox",
+      "fillMs": 30000
+    }
+  },
+  {
+    "name": "United Kingdom, apostrophe",
+    "expect": "low",
+    "input": {
+      "email": "siobhan.oconnor@example.com",
+      "name": "Siobhán O'Connor",
+      "phone": "07700 900123",
+      "country": "GB",
+      "ipCountry": "GB",
+      "userAgent": "safari-mac",
+      "fillMs": 18000
+    }
+  },
+  {
+    "name": "Ireland, Irish-language name",
+    "expect": "low",
+    "input": {
+      "email": "padraig@example.org",
+      "name": "Pádraig Ó Briain",
+      "phone": "+353 87 123 4567",
+      "country": "IE",
+      "ipCountry": "IE",
+      "userAgent": "chrome",
+      "fillMs": 27000
+    }
+  },
+  {
+    "name": "Vietnam, diacritics",
+    "expect": "low",
+    "input": {
+      "email": "minhkhai.nguyen@example.com",
+      "name": "Nguyễn Thị Minh Khai",
+      "phone": "+84 912 345 678",
+      "country": "VN",
+      "ipCountry": "VN",
+      "userAgent": "android",
+      "fillMs": 33000
+    }
+  },
+  {
+    "name": "China, two-character name",
+    "expect": "low",
+    "input": {
+      "email": "wangwei88@example.com",
+      "name": "王伟",
+      "phone": "+86 138 0013 8000",
+      "country": "CN",
+      "ipCountry": "CN",
+      "userAgent": "chrome",
+      "fillMs": 21000
+    }
+  },
+  {
+    "name": "Japan, kanji with space",
+    "expect": "low",
+    "input": {
+      "email": "hanako.sato@example.net",
+      "name": "佐藤 花子",
+      "company": "株式会社サンプル",
+      "phone": "090-1234-5678",
+      "country": "JP",
+      "ipCountry": "JP",
+      "userAgent": "safari-ios",
+      "fillMs": 29000
+    }
+  },
+  {
+    "name": "South Korea, hangul",
+    "expect": "low",
+    "input": {
+      "email": "minjun.kim@example.com",
+      "name": "김민준",
+      "phone": "+82 10-1234-5678",
+      "country": "KR",
+      "ipCountry": "KR",
+      "userAgent": "android",
+      "fillMs": 17000
+    }
+  },
+  {
+    "name": "India, long name",
+    "expect": "low",
+    "input": {
+      "email": "v.l.narasimhan@example.org",
+      "name": "Venkata Lakshmi Narasimhan",
+      "company": "Sri Lakshmi Textiles Pvt Ltd",
+      "phone": "+91 98765 43210",
+      "country": "IN",
+      "ipCountry": "IN",
+      "userAgent": "chrome",
+      "fillMs": 38000
+    }
+  },
+  {
+    "name": "Nigeria, national format",
+    "expect": "low",
+    "input": {
+      "email": "chukwuemeka.okonkwo@example.com",
+      "name": "Chukwuemeka Okonkwo",
+      "phone": "0803 123 4567",
+      "country": "NG",
+      "ipCountry": "NG",
+      "userAgent": "android",
+      "fillMs": 26000
+    }
+  },
+  {
+    "name": "Nigeria, Yoruba diacritics",
+    "expect": "low",
+    "input": {
+      "email": "oluwaseun.adebayo@example.net",
+      "name": "Oluwaseun Adébáyọ̀",
+      "phone": "+234 803 123 4567",
+      "country": "NG",
+      "ipCountry": "NG",
+      "userAgent": "chrome",
+      "fillMs": 31000
+    }
+  },
+  {
+    "name": "Kenya",
+    "expect": "low",
+    "input": {
+      "email": "wanjiru.kamau@example.com",
+      "name": "Wanjiru Kamau",
+      "company": "Kamau Agro Supplies",
+      "phone": "+254 712 345678",
+      "country": "KE",
+      "ipCountry": "KE",
+      "userAgent": "android",
+      "fillMs": 24000
+    }
+  },
+  {
+    "name": "South Africa, hyphenated surname",
+    "expect": "low",
+    "input": {
+      "email": "thandiwe@example.org",
+      "name": "Thandiwe Nkosi-Dlamini",
+      "phone": "+27 82 123 4567",
+      "country": "ZA",
+      "ipCountry": "ZA",
+      "userAgent": "safari-ios",
+      "fillMs": 20000
+    }
+  },
+  {
+    "name": "Ghana",
+    "expect": "low",
+    "input": {
+      "email": "kwame.mensah@example.com",
+      "name": "Kwame Mensah-Boateng",
+      "phone": "+233 24 123 4567",
+      "country": "GH",
+      "ipCountry": "GH",
+      "userAgent": "chrome",
+      "fillMs": 28000
+    }
+  },
+  {
+    "name": "Egypt",
+    "expect": "low",
+    "input": {
+      "email": "ahmed.abdelrahman@example.net",
+      "name": "Ahmed Abdel-Rahman",
+      "phone": "+20 10 1234 5678",
+      "country": "EG",
+      "ipCountry": "EG",
+      "userAgent": "android",
+      "fillMs": 25000
+    }
+  },
+  {
+    "name": "Morocco, compound given name",
+    "expect": "low",
+    "input": {
+      "email": "fz.elidrissi@example.com",
+      "name": "Fatima-Zahra El Idrissi",
+      "phone": "+212 612-345678",
+      "country": "MA",
+      "ipCountry": "MA",
+      "userAgent": "chrome",
+      "fillMs": 34000
+    }
+  },
+  {
+    "name": "United States, national format",
+    "expect": "low",
+    "input": {
+      "email": "marykate@example.com",
+      "name": "Mary-Kate O'Neil",
+      "company": "O'Neil Plumbing LLC",
+      "phone": "(555) 201-4477",
+      "country": "US",
+      "ipCountry": "US",
+      "userAgent": "safari-mac",
+      "fillMs": 15000
+    }
+  },
+  {
+    "name": "Canada, French name",
+    "expect": "low",
+    "input": {
+      "email": "emilie.tremblay@example.org",
+      "name": "Émilie Tremblay",
+      "phone": "+1 514 555 0199",
+      "country": "CA",
+      "ipCountry": "CA",
+      "userAgent": "firefox",
+      "fillMs": 23000
+    }
+  },
+  {
+    "name": "Argentina, mobile with 9",
+    "expect": "low",
+    "input": {
+      "email": "agustina.fernandez@example.com",
+      "name": "Agustina Fernández",
+      "phone": "+54 9 11 2345-6789",
+      "country": "AR",
+      "ipCountry": "AR",
+      "userAgent": "android",
+      "fillMs": 27000
+    }
+  },
+  {
+    "name": "Colombia",
+    "expect": "low",
+    "input": {
+      "email": "juancamilo.rodriguez@example.net",
+      "name": "Juan Camilo Rodríguez",
+      "phone": "+57 301 234 5678",
+      "country": "CO",
+      "ipCountry": "CO",
+      "userAgent": "chrome",
+      "fillMs": 19000
+    }
+  },
+  {
+    "name": "Chile",
+    "expect": "low",
+    "input": {
+      "email": "constanza.munoz@example.com",
+      "name": "Constanza Muñoz",
+      "phone": "+56 9 8765 4321",
+      "country": "CL",
+      "ipCountry": "CL",
+      "userAgent": "safari-ios",
+      "fillMs": 22000
+    }
+  },
+  {
+    "name": "Peru, Quechua surnames",
+    "expect": "low",
+    "input": {
+      "email": "luz.quispe@example.org",
+      "name": "Luz Quispe Mamani",
+      "phone": "987 123 456",
+      "country": "PE",
+      "ipCountry": "PE",
+      "userAgent": "android",
+      "fillMs": 30000
+    }
+  },
+  {
+    "name": "Guatemala, Mayan name",
+    "expect": "low",
+    "input": {
+      "email": "ixchel.tzul@example.com",
+      "name": "Ixchel Tzul",
+      "phone": "5012 3456",
+      "country": "GT",
+      "ipCountry": "GT",
+      "userAgent": "android",
+      "fillMs": 26000
+    }
+  },
+  {
+    "name": "Very short real surname as the whole name",
+    "expect": "low",
+    "input": { "email": "ng@example.org", "name": "Ng", "userAgent": "chrome", "fillMs": 12000 }
+  },
+  {
+    "name": "Poland, plus alias on a corporate address",
+    "expect": "low",
+    "input": {
+      "email": "lena+news@example.com",
+      "name": "Lena Kowalska",
+      "company": "Kowalski & Synowie sp. z o.o.",
+      "phone": "+48 512 345 678",
+      "country": "PL",
+      "ipCountry": "PL",
+      "userAgent": "firefox",
+      "fillMs": 20000
+    }
+  },
+  {
+    "name": "Traveller: declared MX, IP in US",
+    "expect": "low",
+    "input": {
+      "email": "daniela.rios@example.com",
+      "name": "Daniela Ríos",
+      "phone": "+52 33 1234 5678",
+      "country": "MX",
+      "ipCountry": "US",
+      "userAgent": "safari-ios",
+      "fillMs": 25000
+    }
+  },
+  {
+    "name": "Office behind a cloud proxy",
+    "expect": "low",
+    "input": {
+      "email": "s.haddad@example.net",
+      "name": "Samir Haddad",
+      "company": "Haddad Consulting",
+      "asn": "AS16509",
+      "ip": "198.51.100.23",
+      "userAgent": "chrome",
+      "fillMs": 40000
+    }
+  },
+  {
+    "name": "Typo in the provider domain only",
+    "expect": "low",
+    "emailParts": ["rosa.perez", "gmial.com"],
+    "input": {
+      "name": "Rosa Elena Pérez",
+      "country": "HN",
+      "ipCountry": "HN",
+      "phone": "9876 1234",
+      "userAgent": "android",
+      "fillMs": 21000
+    },
+    "signals": ["email-typo"]
+  },
+  {
+    "name": "Thailand",
+    "expect": "low",
+    "input": {
+      "email": "somchai.s@example.com",
+      "name": "Somchai Srisuk",
+      "phone": "+66 81 234 5678",
+      "country": "TH",
+      "ipCountry": "TH",
+      "userAgent": "android",
+      "fillMs": 24000
+    }
+  },
+  {
+    "name": "Indonesia, Balinese name",
+    "expect": "low",
+    "input": {
+      "email": "putu.ayu@example.org",
+      "name": "Putu Ayu Wulandari",
+      "phone": "+62 812-3456-7890",
+      "country": "ID",
+      "ipCountry": "ID",
+      "userAgent": "android",
+      "fillMs": 29000
+    }
+  },
+  {
+    "name": "Philippines, abbreviated given name",
+    "expect": "low",
+    "input": {
+      "email": "cristina.delacruz@example.com",
+      "name": "Ma. Cristina Dela Cruz",
+      "phone": "+63 917 123 4567",
+      "country": "PH",
+      "ipCountry": "PH",
+      "userAgent": "chrome",
+      "fillMs": 32000
+    }
+  },
+  {
+    "name": "Turkey, dotless i",
+    "expect": "low",
+    "input": {
+      "email": "ayse.yilmaz@example.net",
+      "name": "Ayşe Yılmaz",
+      "phone": "+90 532 123 45 67",
+      "country": "TR",
+      "ipCountry": "TR",
+      "userAgent": "chrome",
+      "fillMs": 18000
+    }
+  },
+  {
+    "name": "Saudi Arabia",
+    "expect": "low",
+    "input": {
+      "email": "abdullah.alqahtani@example.com",
+      "name": "Abdullah Al-Qahtani",
+      "phone": "+966 50 123 4567",
+      "country": "SA",
+      "ipCountry": "SA",
+      "userAgent": "safari-ios",
+      "fillMs": 27000
+    }
+  },
+  {
+    "name": "Israel",
+    "expect": "low",
+    "input": {
+      "email": "noa.bd@example.org",
+      "name": "Noa Ben-David",
+      "phone": "+972 52-123-4567",
+      "country": "IL",
+      "ipCountry": "IL",
+      "ip": "2001:db8::2a",
+      "userAgent": "chrome",
+      "fillMs": 16000
+    }
+  },
+  {
+    "name": "Australia, national mobile",
+    "expect": "low",
+    "input": {
+      "email": "charlotte.nguyen@example.com",
+      "name": "Charlotte Nguyen",
+      "phone": "0412 345 678",
+      "country": "AU",
+      "ipCountry": "AU",
+      "userAgent": "safari-mac",
+      "fillMs": 22000
+    }
+  },
+  {
+    "name": "Single Han surname only",
+    "expect": "low",
+    "input": {
+      "email": "wang.f@example.com",
+      "name": "王",
+      "country": "TW",
+      "ipCountry": "TW",
+      "userAgent": "chrome",
+      "fillMs": 14000
+    }
+  },
+  {
+    "name": "Trusted partner domain with an odd local part",
+    "expect": "low",
+    "input": {
+      "email": "xk82731994@example.com",
+      "name": "Partner Integration Account",
+      "userAgent": "chrome",
+      "fillMs": 9000
+    },
+    "options": { "allowDomains": ["example.com"] }
+  }
+]
