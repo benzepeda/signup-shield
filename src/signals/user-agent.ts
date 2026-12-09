@@ -5,7 +5,8 @@ const TOOL_RE =
   /\b(curl|wget|python-requests|python-urllib|aiohttp|httpx|go-http-client|java\/|libwww-perl|okhttp\/[0-2]\.|node-fetch|axios|undici|postmanruntime|insomnia|httpie|scrapy|guzzlehttp|ruby|apache-httpclient)\b/i;
 const HEADLESS_RE =
   /(headlesschrome|headless|phantomjs|slimerjs|selenium|webdriver|puppeteer|playwright|electron\/.*\bcypress)/i;
-const CRAWLER_RE = /(bot|crawler|spider|crawl)\b/i;
+/** "SomethingBot/1.0" or a standalone "bot" word; not phone brands that merely end in "bot". */
+const CRAWLER_RE = /(bot|crawler|spider)\/|\b(bot|crawler|spider)\b/i;
 
 /** Why a user agent looks wrong, or null. */
 export function userAgentProblem(ua: string): string | null {

@@ -40,7 +40,9 @@ export function junkReason(value: string, rules: JunkRules): string | null {
   const letters = folded.match(/\p{L}/gu) ?? [];
   const digits = folded.match(/\p{N}/gu) ?? [];
   if (letters.length === 0) return digits.length > 0 ? "only digits" : "no letters";
-  if (letters.length === 1 && !LOGOGRAPHIC_RE.test(folded)) return "a single letter";
+  if (letters.length === 1 && digits.length === 0 && !LOGOGRAPHIC_RE.test(folded)) {
+    return "a single letter";
+  }
   if (rules.digits && digits.length >= 3) return "contains a number";
   if (/(\p{L})\1\1/u.test(folded)) return "same letter 3+ times in a row";
   const tokens = folded.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
